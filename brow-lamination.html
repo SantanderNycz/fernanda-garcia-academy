@@ -30,12 +30,9 @@
     "inLanguage": "pt-BR"
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" />
-  </noscript>
+  <!-- Fontes locais (self-hosted) -->
+  <link rel="preload" href="fonts/PlayfairDisplay-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="fonts/HankenGrotesk-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
   <link rel="stylesheet" href="style.css" />
   <noscript>
     <style>
@@ -149,8 +146,8 @@
                 <span data-i18n="brow.sidebar.mat">Material didático completo</span>
               </span>
             </div>
-            <a href="/#contato" class="btn btn--primary" data-i18n="brow.sidebar.cta">Quero me inscrever</a>
-            <p class="curso-sidebar__note" data-i18n="brow.sidebar.note">Entraremos em contato pelo WhatsApp com todos os detalhes.</p>
+            <div class="curso-sidebar__closed" data-i18n="sidebar.closed">Vagas encerradas</div>
+            <p class="curso-sidebar__note" data-i18n="sidebar.closed.note">As inscrições desta turma estão encerradas no momento. Siga @fergarcia.beauty no Instagram para saber das próximas datas.</p>
           </aside>
 
         </div>

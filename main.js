@@ -15,6 +15,7 @@ const TRANSLATIONS = {
     "nav.portfolio": "Portfólio",
     "nav.videos": "Vídeos",
     "nav.cursos": "Cursos",
+    "nav.zero": "Lash Lifting do Zero — Método FGA",
     "nav.lash": "Lash Lifting Iniciante",
     "nav.brow": "Brow Lamination + Design",
     "nav.coreano": "Método Coreano",
@@ -82,25 +83,69 @@ const TRANSLATIONS = {
     "cursos.lash.title": "Lash Lifting Profissional",
     "cursos.lash.desc":
       "O guia completo para curvar, projetar e alinhar cílios naturais, da química dos produtos à prática de bancada. Resultado dura 45 – 60 dias.",
-    "cursos.lash.badge": "Disponível",
+    "cursos.lash.badge": "Vagas encerradas",
     "cursos.lash.cta": "Ver curso",
     "cursos.brow.tag": "Curso completo",
     "cursos.brow.title": "Brow Lamination + Design Estratégico",
     "cursos.brow.desc":
       "Laminação e design visagista em um único curso. Sobrancelhas personalizadas para cada rosto, com resultado duradouro de 4 a 6 semanas.",
-    "cursos.brow.badge": "Disponível",
+    "cursos.brow.badge": "Vagas encerradas",
     "cursos.brow.cta": "Ver curso",
     "cursos.coreano.tag": "Aperfeiçoamento · Avançado",
     "cursos.coreano.title": "Lash Lifting - Método Coreano",
     "cursos.coreano.desc":
       "Para profissionais que já dominam o método tradicional. Técnica de aplicação direta com maior velocidade, controle e segurança no procedimento.",
-    "cursos.coreano.badge": "Disponível",
+    "cursos.coreano.badge": "Vagas encerradas",
     "cursos.coreano.cta": "Ver curso",
     "cursos.design.tag": "Em breve",
     "cursos.design.title": "Design de Sobrancelha",
     "cursos.design.desc":
       "Mapeamento facial, técnicas de design e pigmentação para criar sobrancelhas personalizadas e harmoniosas. Conteúdo em desenvolvimento.",
     "cursos.design.badge": "Indisponível no momento",
+    // cursos.html — Lash Lifting do Zero (Método FGA)
+    "cursos.zero.tag": "Turma aberta · Do zero",
+    "cursos.zero.title": "Lash Lifting do Zero — Método FGA",
+    "cursos.zero.desc":
+      "Comece do absoluto zero e domine o Lash Lifting com o Método FGA: fundamentos, segurança e aplicação completa, passo a passo. Resultado dura 45 – 60 dias.",
+    "cursos.zero.badge": "Inscrições abertas",
+    "cursos.zero.cta": "Ver curso",
+    // Estado compartilhado "vagas encerradas"
+    "sidebar.closed": "Vagas encerradas",
+    "sidebar.closed.note":
+      "As inscrições desta turma estão encerradas no momento. Siga @fergarcia.beauty no Instagram para saber das próximas datas.",
+    // lash-lifting-do-zero.html
+    "zero.back": "Todos os cursos",
+    "zero.tag": "Turma aberta · Do zero ao profissional",
+    "zero.h1": "Lash Lifting do Zero <em>Método FGA</em>",
+    "zero.sub":
+      "A formação para começar do absoluto zero e sair aplicando: o Método FGA reúne técnica, segurança e um acabamento assinatura em um só curso.",
+    "zero.h2": "O que é o <em>Método FGA?</em>",
+    "zero.p1":
+      "O Lash Lifting do Zero — Método FGA é a formação completa para quem quer entrar na profissão sem nenhuma experiência prévia. Você aprende desde os fundamentos — anatomia e ciclo do cílio, química dos produtos e biossegurança — até a aplicação completa, no passo a passo exclusivo desenvolvido por Fernanda Garcia.",
+    "zero.p2":
+      "Mais do que ensinar a técnica, o Método FGA forma profissionais seguras: cada etapa é pensada para você repetir resultados naturais e duradouros, de 45 a 60 dias, com previsibilidade, conquistando a confiança das clientes desde os primeiros atendimentos.",
+    "zero.modulos": "Conteúdo do curso",
+    "zero.m1": "Introdução à Profissão e ao Método FGA",
+    "zero.m2": "Anatomia e Ciclo de Crescimento dos Cílios",
+    "zero.m3": "Química dos Produtos — Como e Por Que Funcionam",
+    "zero.m4": "Biossegurança e Organização da Mesa",
+    "zero.m5": "Segurança, Regulamentação e Prevenção de Erros",
+    "zero.m6": "Contraindicações e Patologias",
+    "zero.m7": "Fichas de Anamnese e Teste de Reação Alérgica",
+    "zero.m8": "Materiais Necessários e Como Escolher",
+    "zero.m9": "Análise de Pálpebra e Seleção de Moldes",
+    "zero.m10": "Teste de Maleabilidade e Tempo de Pausa",
+    "zero.m11": "Etapas Práticas do Lash Lifting — Passo a Passo",
+    "zero.m12": "Nutrição, Finalização e Pós-Procedimento",
+    "zero.m13": "Precificação e Primeiros Atendimentos",
+    "zero.sidebar.label": "Fernanda Garcia Academy",
+    "zero.sidebar.h3": "Lash Lifting do Zero — Método FGA",
+    "zero.sidebar.dur": "Resultado dura 45–60 dias",
+    "zero.sidebar.level": "Do zero — sem pré-requisitos",
+    "zero.sidebar.mat": "Material didático completo",
+    "zero.sidebar.cta": "Quero me inscrever",
+    "zero.sidebar.note":
+      "Inscrições abertas. Entraremos em contato pelo WhatsApp com todos os detalhes.",
     // lash-lifting.html
     "lash.back": "Todos os cursos",
     "lash.tag": "Curso iniciante",
@@ -220,6 +265,7 @@ const TRANSLATIONS = {
     "nav.portfolio": "Portfolio",
     "nav.videos": "Videos",
     "nav.cursos": "Courses",
+    "nav.zero": "Lash Lifting from Scratch — FGA Method",
     "nav.lash": "Lash Lifting Beginner",
     "nav.brow": "Brow Lamination + Design",
     "nav.coreano": "Korean Method",
@@ -288,25 +334,69 @@ const TRANSLATIONS = {
     "cursos.lash.title": "Professional Lash Lifting",
     "cursos.lash.desc":
       "The complete guide to curling, projecting and aligning natural lashes — from product chemistry to hands-on practice. Results last 45–60 days.",
-    "cursos.lash.badge": "Available",
+    "cursos.lash.badge": "Enrollment closed",
     "cursos.lash.cta": "View course",
     "cursos.brow.tag": "Complete course",
     "cursos.brow.title": "Brow Lamination + Strategic Design",
     "cursos.brow.desc":
       "Lamination and facial design in one course. Personalised eyebrows for every face, with long-lasting results of 4 to 6 weeks.",
-    "cursos.brow.badge": "Available",
+    "cursos.brow.badge": "Enrollment closed",
     "cursos.brow.cta": "View course",
     "cursos.coreano.tag": "Advanced · Specialisation",
     "cursos.coreano.title": "Lash Lifting — Korean Method",
     "cursos.coreano.desc":
       "For professionals who already master the traditional method. Direct-application technique with greater speed, control and safety.",
-    "cursos.coreano.badge": "Available",
+    "cursos.coreano.badge": "Enrollment closed",
     "cursos.coreano.cta": "View course",
     "cursos.design.tag": "Coming soon",
     "cursos.design.title": "Eyebrow Design",
     "cursos.design.desc":
       "Facial mapping, design techniques and pigmentation to create personalised, harmonious eyebrows. Content in development.",
     "cursos.design.badge": "Unavailable at the moment",
+    // cursos.html — Lash Lifting from Scratch (FGA Method)
+    "cursos.zero.tag": "Open class · From scratch",
+    "cursos.zero.title": "Lash Lifting from Scratch — FGA Method",
+    "cursos.zero.desc":
+      "Start from absolute zero and master Lash Lifting with the FGA Method: fundamentals, safety and full application, step by step. Results last 45–60 days.",
+    "cursos.zero.badge": "Enrollment open",
+    "cursos.zero.cta": "View course",
+    // Shared "enrollment closed" state
+    "sidebar.closed": "Enrollment closed",
+    "sidebar.closed.note":
+      "Enrollment for this class is currently closed. Follow @fergarcia.beauty on Instagram for upcoming dates.",
+    // lash-lifting-do-zero.html
+    "zero.back": "All courses",
+    "zero.tag": "Open class · From scratch to professional",
+    "zero.h1": "Lash Lifting from Scratch <em>FGA Method</em>",
+    "zero.sub":
+      "The training to start from absolute zero and walk out applying: the FGA Method brings together technique, safety and a signature finish in a single course.",
+    "zero.h2": "What is the <em>FGA Method?</em>",
+    "zero.p1":
+      "Lash Lifting from Scratch — the FGA Method is the complete training for anyone entering the profession with no prior experience. You learn from the fundamentals — lash anatomy and growth cycle, product chemistry and biosafety — all the way to full application, following the exclusive step-by-step developed by Fernanda Garcia.",
+    "zero.p2":
+      "More than teaching the technique, the FGA Method trains confident professionals: every step is designed so you can repeat natural, long-lasting results (45 to 60 days) with predictability, earning your clients' trust from the very first appointments.",
+    "zero.modulos": "Course content",
+    "zero.m1": "Introduction to the Profession and the FGA Method",
+    "zero.m2": "Lash Anatomy and Growth Cycle",
+    "zero.m3": "Product Chemistry — How and Why It Works",
+    "zero.m4": "Biosafety and Workstation Setup",
+    "zero.m5": "Safety, Regulations and Error Prevention",
+    "zero.m6": "Contraindications and Conditions",
+    "zero.m7": "Consultation Forms and Allergy Test",
+    "zero.m8": "Required Materials and How to Choose Them",
+    "zero.m9": "Eyelid Analysis and Mould Selection",
+    "zero.m10": "Flexibility Test and Processing Time",
+    "zero.m11": "Practical Steps of Lash Lifting — Step by Step",
+    "zero.m12": "Nourishment, Finishing and Aftercare",
+    "zero.m13": "Pricing and First Appointments",
+    "zero.sidebar.label": "Fernanda Garcia Academy",
+    "zero.sidebar.h3": "Lash Lifting from Scratch — FGA Method",
+    "zero.sidebar.dur": "Results last 45–60 days",
+    "zero.sidebar.level": "From scratch — no prerequisites",
+    "zero.sidebar.mat": "Complete course materials",
+    "zero.sidebar.cta": "I want to enrol",
+    "zero.sidebar.note":
+      "Enrollment open. We will get in touch via WhatsApp with all the details.",
     // lash-lifting.html
     "lash.back": "All courses",
     "lash.tag": "Beginner course",
@@ -542,6 +632,11 @@ if (cursor && follower && window.matchMedia("(hover: hover)").matches) {
    5. MOSAIC — fotos intercaladas com cards
 ════════════════════════════════════════ */
 (function loadMosaic() {
+  // Só roda nas páginas que têm a secção do mosaico (ex.: index).
+  // Sem este guard, as páginas de curso carregam as fotos e depois tentam
+  // inserir no #mosaic inexistente → TypeError em img.onload.
+  if (!document.getElementById("mosaic")) return;
+
   // Lista fixa — ordem preservada, 4 fotos = 1 linha do mosaico
   const FOTOS = [
     "fotos/Mosaico-1.webp",
@@ -561,14 +656,14 @@ if (cursor && follower && window.matchMedia("(hover: hover)").matches) {
 
   // Cards de cor sólida que aparecem no mosaico (intercalados)
   const CARDS = [
-    { type: "dark", patternIdx: 1, text: "Técnica & Arte", sub: "Academy" },
+    { type: "dark", patternIdx: 0, text: "Técnica & Arte", sub: "Academy" },
     {
       type: "accent",
       patternIdx: 0,
       text: "Formando Profissionais",
       sub: "+10 anos",
     },
-    { type: "dark", patternIdx: 1, text: "+100 Alunas", sub: "Formadas" },
+    { type: "dark", patternIdx: 0, text: "+100 Alunas", sub: "Formadas" },
   ];
 
   const foundPhotos = new Array(FOTOS.length).fill(null); // indexed — preserva ordem

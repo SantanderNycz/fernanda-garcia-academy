@@ -30,7 +30,7 @@
   <meta name="twitter:title" content="Fernanda Garcia Academy | Lash Lifting, Brow Lamination e Design de Sobrancelhas" />
   <meta name="twitter:description" content="Aprenda Lash Lifting, Brow Lamination e Design de Sobrancelhas com Fernanda Garcia. Cursos com metodologia exclusiva." />
   <meta name="twitter:image" content="https://fernandagarciaacademy.com/fotos/og-image.jpg" />
-  <meta name="theme-color" content="#8a6d5b" />
+  <meta name="theme-color" content="#44141e" />
 
   <!-- JSON-LD: EducationalOrganization -->
   <script type="application/ld+json">
@@ -50,6 +50,7 @@
       "@type": "OfferCatalog",
       "name": "Cursos de Beleza",
       "itemListElement": [
+        { "@type": "Course", "name": "Lash Lifting do Zero — Método FGA", "url": "https://fernandagarciaacademy.com/lash-lifting-do-zero" },
         { "@type": "Course", "name": "Lash Lifting Profissional", "url": "https://fernandagarciaacademy.com/lash-lifting" },
         { "@type": "Course", "name": "Brow Lamination + Design Estratégico", "url": "https://fernandagarciaacademy.com/brow-lamination" },
         { "@type": "Course", "name": "Lash Lifting Método Coreano", "url": "https://fernandagarciaacademy.com/lash-lifting-coreano" }
@@ -70,13 +71,9 @@
   <link rel="preload" as="image" href="logos/marca-dagua-2.webp" fetchpriority="high" />
   <link rel="preload" as="image" href="fotos/FerGarcia-33.webp" />
 
-  <!-- Google Fonts (async) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" />
-  </noscript>
+  <!-- Fontes locais (self-hosted) -->
+  <link rel="preload" href="fonts/PlayfairDisplay-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="fonts/HankenGrotesk-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
 
   <!-- GSAP -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer
@@ -116,6 +113,7 @@
             </svg>
           </a>
           <div class="nav-dropdown__menu">
+            <a href="/lash-lifting-do-zero" data-i18n="nav.zero">Lash Lifting do Zero — Método FGA</a>
             <a href="/lash-lifting" data-i18n="nav.lash">Lash Lifting Iniciante</a>
             <a href="/brow-lamination" data-i18n="nav.brow">Brow Lamination + Design</a>
             <a href="/lash-lifting-coreano" data-i18n="nav.coreano">Método Coreano</a>

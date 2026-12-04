@@ -22,7 +22,7 @@
   <meta name="twitter:title" content="Cursos de Lash Lifting e Brow Lamination | Fernanda Garcia Academy" />
   <meta name="twitter:description" content="Conheça todos os cursos da Fernanda Garcia Academy: Lash Lifting, Brow Lamination e Método Coreano." />
   <meta name="twitter:image" content="https://fernandagarciaacademy.com/fotos/og-image.jpg" />
-  <meta name="theme-color" content="#8a6d5b" />
+  <meta name="theme-color" content="#44141e" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -87,12 +87,9 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" />
-  </noscript>
+  <!-- Fontes locais (self-hosted) -->
+  <link rel="preload" href="fonts/PlayfairDisplay-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="fonts/HankenGrotesk-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
 
   <link rel="stylesheet" href="style.css" />
   <noscript>
@@ -152,6 +149,20 @@
     <section style="background: var(--color-light); padding-block: 0;">
       <div class="cursos-grid">
 
+        <!-- Lash Lifting do Zero — Método FGA (disponível) -->
+        <article class="curso-card reveal" id="lash-lifting-do-zero">
+          <img src="Capas/Lash.webp" alt="Lash Lifting do Zero — Método FGA" loading="lazy" width="900" height="929" />
+          <div class="curso-card__body">
+            <span class="curso-card__tag" data-i18n="cursos.zero.tag">Turma aberta · Do zero</span>
+            <h2 class="curso-card__title" data-i18n="cursos.zero.title">Lash Lifting do Zero — Método FGA</h2>
+            <p class="curso-card__desc" data-i18n="cursos.zero.desc">Comece do absoluto zero e domine o Lash Lifting com o Método FGA: fundamentos, segurança e aplicação completa, passo a passo. Resultado dura 45 – 60 dias.</p>
+            <span class="curso-card__badge" data-i18n="cursos.zero.badge">Inscrições abertas</span>
+            <div class="curso-card__cta">
+              <a href="/lash-lifting-do-zero" class="btn btn--primary" data-i18n="cursos.zero.cta">Ver curso</a>
+            </div>
+          </div>
+        </article>
+
         <!-- Lash Lifting Iniciante -->
         <article class="curso-card reveal" id="lash-lifting">
           <!-- <div class="curso-card__img-placeholder">
@@ -162,7 +173,7 @@
             <span class="curso-card__tag" data-i18n="cursos.lash.tag">Curso iniciante</span>
             <h2 class="curso-card__title" data-i18n="cursos.lash.title">Lash Lifting Profissional</h2>
             <p class="curso-card__desc" data-i18n="cursos.lash.desc">O guia completo para curvar, projetar e alinhar cílios naturais, da química dos produtos à prática de bancada. Resultado dura 45 – 60 dias.</p>
-            <span class="curso-card__badge" data-i18n="cursos.lash.badge">Disponível</span>
+            <span class="curso-card__badge curso-card__badge--closed" data-i18n="cursos.lash.badge">Vagas encerradas</span>
             <div class="curso-card__cta">
               <a href="/lash-lifting" class="btn btn--primary" data-i18n="cursos.lash.cta">Ver curso</a>
             </div>
@@ -179,7 +190,7 @@
             <span class="curso-card__tag" data-i18n="cursos.brow.tag">Curso completo</span>
             <h2 class="curso-card__title" data-i18n="cursos.brow.title">Brow Lamination + Design Estratégico</h2>
             <p class="curso-card__desc" data-i18n="cursos.brow.desc">Laminação e design visagista em um único curso. Sobrancelhas personalizadas para cada rosto, com resultado duradouro de 4 a 6 semanas.</p>
-            <span class="curso-card__badge" data-i18n="cursos.brow.badge">Disponível</span>
+            <span class="curso-card__badge curso-card__badge--closed" data-i18n="cursos.brow.badge">Vagas encerradas</span>
             <div class="curso-card__cta">
               <a href="/brow-lamination" class="btn btn--primary" data-i18n="cursos.brow.cta">Ver curso</a>
             </div>
@@ -196,7 +207,7 @@
             <span class="curso-card__tag" data-i18n="cursos.coreano.tag">Aperfeiçoamento · Avançado</span>
             <h2 class="curso-card__title" data-i18n="cursos.coreano.title">Lash Lifting - Método Coreano</h2>
             <p class="curso-card__desc" data-i18n="cursos.coreano.desc">Para profissionais que já dominam o método tradicional. Técnica de aplicação direta com maior velocidade, controle e segurança no procedimento.</p>
-            <span class="curso-card__badge" data-i18n="cursos.coreano.badge">Disponível</span>
+            <span class="curso-card__badge curso-card__badge--closed" data-i18n="cursos.coreano.badge">Vagas encerradas</span>
             <div class="curso-card__cta">
               <a href="/lash-lifting-coreano" class="btn btn--primary" data-i18n="cursos.coreano.cta">Ver curso</a>
             </div>

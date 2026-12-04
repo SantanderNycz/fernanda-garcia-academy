@@ -32,7 +32,7 @@
 
 .curso-card {
   background: var(--color-light);
-  border: 1px solid rgba(167, 135, 114, 0.2);
+  border: 1px solid rgba(43, 32, 35, 0.12);
   border-radius: 4px;
   overflow: hidden;
   display: flex;
@@ -44,7 +44,7 @@
 
 .curso-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 60px rgba(40, 40, 41, 0.1);
+  box-shadow: 0 20px 60px rgba(43, 32, 35, 0.1);
 }
 
 .curso-card.unavailable {
@@ -56,7 +56,7 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: linear-gradient(135deg, #d4c5b8, #bda898);
+  background: linear-gradient(135deg, var(--color-beige), var(--color-beige-deep));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -65,7 +65,7 @@
 .curso-card__img-placeholder {
   width: 100%;
   aspect-ratio: 4 / 3;
-  background: linear-gradient(135deg, #6a5555 0%, #3a2d2d 100%);
+  background: linear-gradient(135deg, var(--color-red) 0%, var(--color-dark-deep) 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -74,7 +74,7 @@
 .curso-card__img-placeholder svg {
   width: 48px;
   height: 48px;
-  color: var(--color-accent);
+  color: var(--color-red);
   opacity: 0.5;
 }
 
@@ -100,25 +100,25 @@
   font-weight: 500;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-red);
 }
 
 .curso-card.unavailable .curso-card__tag {
-  color: rgba(40, 40, 41, 0.4);
+  color: rgba(43, 32, 35, 0.4);
 }
 
 .curso-card__title {
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 300;
-  color: rgba(40, 40, 41, 0.9);
+  color: rgba(43, 32, 35, 0.9);
   line-height: 1.2;
 }
 
 .curso-card__desc {
   font-size: 0.85rem;
   line-height: 1.8;
-  color: rgba(40, 40, 41, 0.65);
+  color: rgba(43, 32, 35, 0.65);
   flex: 1;
 }
 
@@ -131,15 +131,22 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-light);
-  background: var(--color-accent);
+  background: var(--color-red);
   padding: 0.35rem 0.8rem;
   border-radius: 2px;
   align-self: flex-start;
 }
 
+/* Vagas encerradas — turma com inscrições fechadas (página ainda visível) */
+.curso-card__badge--closed {
+  background: transparent;
+  color: var(--color-muted);
+  border: 1px solid rgba(43, 32, 35, 0.22);
+}
+
 .curso-card.unavailable .curso-card__badge {
-  background: rgba(40, 40, 41, 0.2);
-  color: rgba(40, 40, 41, 0.5);
+  background: rgba(43, 32, 35, 0.2);
+  color: rgba(43, 32, 35, 0.5);
 }
 
 .curso-card__cta {
@@ -159,7 +166,7 @@
 }
 
 .back-link:hover {
-  color: var(--color-accent);
+  color: var(--color-hover);
 }
 
 .back-link svg {
