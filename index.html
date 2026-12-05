@@ -63,25 +63,25 @@
   <link rel="stylesheet" href="style.css" />
   <noscript>
     <style>
-      .gs-reveal, .reveal { opacity: 1 !important; transform: none !important; }
+      .gs-reveal,
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
     </style>
   </noscript>
 
   <!-- Preloads críticos: LCP logo da nav + foto hero -->
   <link rel="preload" as="image" href="logos/marca-dagua-2.webp" fetchpriority="high" />
-  <link rel="preload" as="image" href="fotos/FerGarcia-33.webp" />
+  <link rel="preload" as="image" href="fotos/Fotos -20261129T194533Z-1-001/Fotos/Selecionadas/_KTF7598.jpg" />
 
   <!-- Fontes locais (self-hosted) -->
   <link rel="preload" href="fonts/PlayfairDisplay-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
   <link rel="preload" href="fonts/HankenGrotesk-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin />
 
   <!-- GSAP -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer
-    integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt"
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer
-    integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d"
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
 
 <body>
@@ -175,7 +175,7 @@
         <div class="sobre__grid">
           <div class="sobre__photo-wrap gs-reveal">
             <div class="sobre__photo-placeholder">
-              <img src="fotos/FerGarcia-33.webp" alt="Fernanda Garcia" class="sobre__photo" id="sobrePhoto" width="600" height="800" fetchpriority="high" />
+              <img src="fotos/Fotos/Selecionadas/_KTF7598.jpg" alt="Fernanda Garcia" class="sobre__photo" id="sobrePhoto" width="600" height="800" fetchpriority="high" />
               <div class="sobre__photo-fallback">
                 <span>FG</span>
               </div>
@@ -494,7 +494,7 @@
 
   <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M18 15l-6-6-6 6"/>
+      <path d="M18 15l-6-6-6 6" />
     </svg>
   </button>
   <script src="main.js" defer></script>
